@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book a Session | TutorConnect</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Tutor<span>Connect</span></div>
+
+        <nav>
+            <a href="student_dashboard.php">Student Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="registration-container">
+
+        <div class="registration-card">
+
+            <h1>Book a Tutoring Session</h1>
+
+            <p class="subtitle">
+                Choose your subject and preferred session time. We will assign an available tutor for you.
+            </p>
+
+            <form action="../php/process_booking.php" method="POST" id="bookingForm">
+
+                <div class="form-group">
+                    <label for="subject">Select Subject</label>
+
+                    <select id="subject" name="subject" required>
+                        <option value="">Choose a subject</option>
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Data Science">Data Science</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="booking_date">Booking Date</label>
+
+                    <input type="date"
+                        id="booking_date"
+                        name="booking_date"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="booking_time">Booking Time</label>
+
+                    <input type="time"
+                        id="booking_time"
+                        name="booking_time"
+                        required>
+                </div>
+
+                <button type="submit">Book Session</button>
+
+                <button type="button" id="addSessionButton" style="margin-top: 12px;">
+                    Add to Schedule Preview
+                </button>
+
+            </form>
+
+            <div class="form-group" style="margin-top: 30px;">
+                <h2>Session Schedule Preview</h2>
+
+                <p class="subtitle">
+                    Your selected sessions will appear below.
+                </p>
+
+                <div id="sessionSchedule">
+                    <p>No sessions added yet.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="../js/validation.js"></script>
+    <script src="../js/booking_schedule.js"></script>
+
+</body>
+
+</html>

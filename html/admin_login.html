@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administrator Login | TutorConnect</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Tutor<span>Connect</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <main class="registration-container">
+
+        <div class="registration-card">
+
+            <h1>Administrator Login</h1>
+
+            <p class="subtitle">
+                Sign in to access the administration dashboard.
+            </p>
+
+            <form action="../php/admin_login.php" method="POST">
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <input type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter administrator email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+
+                    <input type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required>
+                </div>
+
+                <button type="submit">Administrator Login</button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>

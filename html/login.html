@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Login | Tutoring Management</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Tutor<span>Connect</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <main class="registration-container">
+        <div class="registration-card">
+
+            <h1>Welcome Back</h1>
+
+            <p class="subtitle">
+                Log in to access your tutoring account.
+            </p>
+
+            <form action="../php/login.php" method="POST" id="loginForm">
+
+                <div class="form-group">
+                    <label for="loginEmail">Email Address</label>
+
+                    <input type="email"
+                        id="loginEmail"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+
+                    <input type="password"
+                        id="loginPassword"
+                        name="password"
+                        placeholder="Enter your password"
+                        required>
+                </div>
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <p class="subtitle" style="margin-top: 25px; margin-bottom: 0;">
+                Don't have an account?
+                <a href="register.html">Register here</a>
+            </p>
+
+        </div>
+    </main>
+
+    <script src="../js/validation.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration | Tutoring Management</title>
+    <link rel="stylesheet" href="../css/style.css">
+
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Tutor<span>Connect</span></div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+        </nav>
+
+    </header>
+
+    <main class="registration-container">
+    <div class="registration-card">
+
+        <h1>Create Your Account</h1>
+
+        <p class="subtitle">
+            Join TutorConnect and start your learning journey.
+        </p>
+
+        <form action="../php/register.php" method="POST" id="registerForm">
+
+        <div class="form-group">
+            <label for="first_name">First Name</label>
+            <input type="text" id="first_name" name="first_name"
+                placeholder="Enter your first name" required
+                 minlength="2" maxlength="50" required>
+        </div>
+
+        <div class="form-group">
+            <label for="last_name">Last Name</label>
+            <input type="text" id="last_name" name="last_name"
+                placeholder="Enter your last name" required
+                minlength="2" maxlength="50" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email address" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+                placeholder="Enter your phone number" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password"
+                placeholder="Create a password" required>
+        </div>
+
+        <div class="form-group">
+            <label for="confirm_password">Confirm Password</label>
+            <input type="password" id="confirm_password"
+                name="confirm_password"
+                placeholder="Confirm your password" required>
+        </div>
+
+        <button type="submit">Create Account</button>
+
+    </form>
+
+    </div>
+    </main>
+
+    <script src="../js/validation.js"></script>
+
+</body>
+</html>
